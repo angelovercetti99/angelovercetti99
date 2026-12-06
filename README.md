@@ -10,7 +10,7 @@ I like knowing what happens under the hood: memory, processes, networks, the mac
 
 At 42 Porto there are no teachers or lectures. You get a project, figure it out with other students and get evaluated by them. I try to learn the same way outside school, so I'm building my own home server and running real services on it instead of only reading about them.
 
-I'm also a personal trainer, and Progrex is where the two things meet.
+I used to work as a personal trainer, and Progrex is where that and programming meet.
 
 Open to remote opportunities where I can keep learning and take ownership of infrastructure and automation.
 
@@ -18,11 +18,11 @@ Open to remote opportunities where I can keep learning and take ownership of inf
 
 **using**
 
-![Using](https://skillicons.dev/icons?i=c,bash,linux,debian,git,github,vim,vscode,ts,react)
+![Using](https://skillicons.dev/icons?i=c,python,bash,linux,debian,git,github,vim,vscode,ts,react)
 
 **learning**
 
-![Learning](https://skillicons.dev/icons?i=docker,raspberrypi,nginx,githubactions,python,kubernetes,terraform,ansible,prometheus,grafana,aws,azure,gcp)
+![Learning](https://skillicons.dev/icons?i=docker,raspberrypi,nginx,githubactions,postgres,kubernetes,terraform,ansible,prometheus,grafana,aws,azure,gcp)
 
 ## ~$ current-goals
 
