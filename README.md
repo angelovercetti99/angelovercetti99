@@ -6,32 +6,44 @@
 
 ## ~$ about me
 
-Software Developer in progress - Systems & Infrastructure focus - Future DevOps Engineer.
-Student @ 42 Porto. Learning through a peer-to-peer, project-based methodology with no teachers, just real problems solved alongside other students.
-Currently on the Common Core, heading towards the Advanced Unix and Networking specialization, building a path towards DevOps/SRE work.
-Looking for remote opportunities where I can keep learning and take ownership of infrastructure and automation.
+I like knowing what happens under the hood: memory, processes, networks, the machine the code actually runs on. That's what pulled me towards infrastructure.
+
+At 42 Porto there are no teachers or lectures. You get a project, figure it out with other students and get evaluated by them. I try to learn the same way outside school, so I'm building my own home server and running real services on it instead of only reading about them.
+
+I'm also a personal trainer, and Progrex is where the two things meet.
+
+Open to remote opportunities where I can keep learning and take ownership of infrastructure and automation.
 
 ## ~$ techstack
 
-![Skills](https://skillicons.dev/icons?i=c,python,bash,linux,git,docker,kubernetes,terraform,ansible,azure,sql)
+**using**
+
+![Using](https://skillicons.dev/icons?i=c,bash,linux,debian,git,github,vim,vscode,ts,react)
+
+**learning**
+
+![Learning](https://skillicons.dev/icons?i=docker,raspberrypi,nginx,githubactions,python,kubernetes,terraform,ansible,prometheus,grafana,aws,azure,gcp)
 
 ## ~$ current-goals
 
 - [ ] Finish the Common Core at 42 Porto
-- [ ] Start the Advanced Unix and Networking specialization
-- [ ] Get comfortable with Docker and start learning Kubernetes
-- [ ] Get the Azure Fundamentals (AZ-900) certification
-- [ ] Build a portfolio project with a full CI/CD pipeline
+- [ ] Do the DevOps & Network specialization, also at 42
+- [ ] Finish my home server: Raspberry Pi, Docker and self-hosted services
+- [ ] Get a cloud certification (AWS, Azure or Google Cloud)
 
 ## ~$ featured-projects
 
-- **[libft](https://github.com/angelovercetti99/42_common_core/tree/main/libft)** `C`
-  - My own C library, rebuilt from scratch.
-  - *Learned:* memory management with malloc and free, pointers, linked lists, Makefiles.
+- **[Progrex](https://github.com/angelovercetti99/progrex)** `TypeScript` `React Native` `Cloudflare`
+  - A training app (iOS, Android, web) where the plan adapts to where you train, the equipment you have and how your day is going.
+  - *Learned:* building a product end to end, a serverless API on Cloudflare Workers, deploying a web app.
 
-- **[born2beroot](https://github.com/angelovercetti99/42_common_core/tree/main/born2beroot)** `Linux` `Bash`
+- **[push_swap](https://github.com/angelovercetti99/push_swap)** `C` `in progress`
+  - Sorting integers with two stacks and a small set of operations, in as few moves as possible. Four strategies (O(n²), O(n√n), O(n log n) and an adaptive one that picks based on how disordered the input is). Pair project with [sabsilva](https://github.com/slimadev04-ux).
+  - *Learned:* linked lists, algorithm complexity, working as a team with branches and pull requests.
+
+- **born2beroot** `Linux` `Bash` `coming soon`
   - A hardened Linux server running in a virtual machine.
-  - *Learned:* disk partitioning with LVM, SSH, firewall rules, sudo and password policies, a monitoring script.
+  - *Will cover:* disk partitioning with LVM, SSH, firewall rules, sudo and password policies, a monitoring script.
 
 ## ~$ github-stats
 
@@ -45,6 +57,7 @@ Looking for remote opportunities where I can keep learning and take ownership of
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angelomarques96/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angelosobralmarques@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/neurosiya/)
 
 <div align="center">
 
